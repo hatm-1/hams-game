@@ -1,5 +1,5 @@
 /* همس — يشغّل اللعبة بدون إنترنت */
-const V = 'hams-v2';
+const V = 'hams-v3';
 const FONTS = V + '-fonts';
 const CORE = ['./', './index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png'];
 
